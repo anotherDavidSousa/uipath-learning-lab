@@ -1,0 +1,6 @@
+{
+  "Name": "automaçãoOutlook2sheets",
+  "ProjectType": "Process",
+  "Description": "Learning project that extracts structured transaction fields from Outlook emails and appends them to Google Sheets.",
+  "MainFile": "Main.xaml"
+}

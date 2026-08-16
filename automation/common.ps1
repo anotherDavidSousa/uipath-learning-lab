@@ -22,7 +22,9 @@ function Invoke-LabGit {
         [switch]$AllowFailure
     )
 
-    $output = & git -C $Root @Arguments 2>&1
+    # Keep non-ASCII paths readable so evidence collection can match them to
+    # files on disk instead of receiving Git's escaped representation.
+    $output = & git -c core.quotePath=false -C $Root @Arguments 2>&1
     $exitCode = $LASTEXITCODE
     if ($exitCode -ne 0 -and -not $AllowFailure) {
         throw "Git command failed: git $($Arguments -join ' ')`n$($output -join [Environment]::NewLine)"

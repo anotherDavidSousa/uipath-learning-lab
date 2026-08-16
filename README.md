@@ -20,8 +20,8 @@ Raw conversations, credentials, local paths, and raw execution logs are never in
 | Area | Status |
 | --- | --- |
 | Studio foundations | Practicing |
-| Variables and arguments | Planned |
-| Control flow | Planned |
+| Variables and arguments | Practicing |
+| Control flow | Practicing |
 | UI automation | Practicing |
 | Data and Excel | Practicing |
 | APIs | Planned |
@@ -29,7 +29,13 @@ Raw conversations, credentials, local paths, and raw execution logs are never in
 
 See the full [learning roadmap](./ROADMAP.md) and the chronological [learning log](./LEARNING_LOG.md).
 
-## Latest project
+## Latest projects
+
+### Outlook Email Data to Google Sheets
+
+An original workflow reads selected Outlook messages, extracts structured fields with regular expressions, accumulates them in a DataTable, and appends the results to Google Sheets. The public workflow source is sanitized and includes reviewed visual evidence.
+
+[View the project, setup instructions, and visual evidence](./projects/002-testando_ideias_praticando_a_ferramenta/automaçãoOutlook2sheets/)
 
 ### Table Data Extraction for Sales Opportunities to Google Sheets
 

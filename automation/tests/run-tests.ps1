@@ -52,6 +52,9 @@ try {
     New-Item -ItemType Directory -Force -Path $projectDir | Out-Null
     '{"name":"arguments"}' | Set-Content -LiteralPath (Join-Path $projectDir 'project.json')
     '<Activity />' | Set-Content -LiteralPath (Join-Path $projectDir 'Main.xaml')
+    $unicodeProjectDir = Join-Path $repo 'projects/002-automação'
+    New-Item -ItemType Directory -Force -Path $unicodeProjectDir | Out-Null
+    '<Activity />' | Set-Content -LiteralPath (Join-Path $unicodeProjectDir 'Main.xaml')
     $now = [DateTimeOffset]::Now.ToString('o')
     @(
         "$now ERROR SelectorNotFoundException path=C:\Users\PrivateUser\secret"
@@ -68,7 +71,7 @@ try {
     Assert-True (Test-Path $evidencePath) 'evidence.json should be generated.'
     Assert-True (Test-Path $promptPath) 'chronicler-prompt.md should be generated.'
     $evidence = Get-Content -Raw $evidencePath | ConvertFrom-Json
-    Assert-True ($evidence.uipath.changedFiles.Count -eq 2) 'UiPath changes should be detected.'
+    Assert-True ($evidence.uipath.changedFiles.Count -eq 3) 'UiPath changes, including paths with non-ASCII characters, should be detected.'
     Assert-True ($evidence.uipath.logs.executionSummary.errors -eq 1) 'One error should be summarized.'
     Assert-True ($evidence.uipath.logs.executionSummary.successes -eq 1) 'One success should be summarized.'
     Assert-True (($evidence | ConvertTo-Json -Depth 20) -notmatch 'PrivateUser') 'User paths should be redacted.'
