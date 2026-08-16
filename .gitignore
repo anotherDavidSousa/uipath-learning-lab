@@ -1,0 +1,47 @@
+# Private study-session state and evidence
+.study/
+
+# UiPath logs, packages, execution output, and local caches
+*.log
+logs/
+output/
+*.nupkg
+.local/
+.cache/
+.screenshots/
+
+# UiPath local/user-specific files (keep project.json and *.xaml tracked)
+.settings/
+.objects/
+.project/
+.entities/
+.templates/
+.tmh/
+project.local.json
+~*.xaml
+*.user
+
+# Credentials and environment-local configuration
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+credentials*.json
+secrets*.json
+
+# Editor and operating-system noise
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Session 001 uses an official introductory template. Keep its UiPath source
+# local while publishing only the learning record and reviewed screenshots.
+projects/001-aprendendo-templates/TableDataExtractionforSalesOpportunitiestoGoogleSheets/*
+!projects/001-aprendendo-templates/TableDataExtractionforSalesOpportunitiestoGoogleSheets/README.md
+!projects/001-aprendendo-templates/TableDataExtractionforSalesOpportunitiestoGoogleSheets/docs/
+!projects/001-aprendendo-templates/TableDataExtractionforSalesOpportunitiestoGoogleSheets/docs/images/
+!projects/001-aprendendo-templates/TableDataExtractionforSalesOpportunitiestoGoogleSheets/docs/images/*.png

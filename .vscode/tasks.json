@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Study Session",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/automation/study-start.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Finish Study Session",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/automation/study-finish.ps1"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
