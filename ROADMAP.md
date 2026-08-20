@@ -4,7 +4,7 @@ This roadmap tracks demonstrated learning, not course attendance. A topic moves 
 
 ## Phase 1 - Studio foundations
 
-- [ ] Studio interface, activities, packages, and project structure
+- [x] Studio interface, activities, packages, and project structure
 - [ ] Variables, data types, and arguments
 - [ ] Sequences, flowcharts, and control flow
 - [ ] Debugging, logging, and exception basics
